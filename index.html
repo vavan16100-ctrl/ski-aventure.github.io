@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ski Aventure — découvrez les plus belles stations, disciplines et conseils pour vivre la montagne en hiver.">
+  <title>Ski Aventure — Sports d’hiver</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="hero" id="accueil">
+    <nav class="navbar" aria-label="Navigation principale">
+      <a class="logo" href="#accueil" aria-label="Ski Aventure — Accueil">
+        <span class="logo-mark">SA</span>
+        <span>Ski Aventure</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links">
+        <a class="active" href="#accueil">Accueil</a>
+        <a href="#stations">Stations</a>
+        <a href="#disciplines">Disciplines</a>
+        <a href="#conseils">Conseils</a>
+        <a href="#galerie">Galerie</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <div class="hero-content reveal">
+      <p class="eyebrow"><span></span> L'hiver vous appelle</p>
+      <h1>Vivez l’aventure<br><em>au sommet !</em></h1>
+      <p class="hero-text">Des pistes immaculées aux sommets grandioses, trouvez votre prochaine aventure au cœur des Alpes.</p>
+      <a class="primary-button" href="#stations">Découvrir les stations <span>→</span></a>
+    </div>
+
+    <a class="scroll-indicator" href="#stations" aria-label="Voir les stations">
+      <span>Défiler</span><i></i>
+    </a>
+  </header>
+
+  <main>
+    <section class="stations section" id="stations">
+      <div class="section-heading reveal">
+        <p class="eyebrow dark"><span></span> Destinations incontournables</p>
+        <h2>Les plus belles stations</h2>
+        <p>Chaque montagne raconte une histoire. Trouvez celle qui vous ressemble.</p>
+      </div>
+
+      <div class="station-grid">
+        <article class="station-card reveal">
+          <div class="card-image"><img src="https://images.unsplash.com/photo-1551698618-1dfe5d97d1f43?auto=format&fit=crop&w=1200&q=85" alt="Domaine skiable à Font-Romeu"><span class="altitude">1 800 m</span></div>
+          <div class="card-content"><p class="location">Pyrénées-Orientales</p><h3>Font-Romeu</h3><p>Un soleil exceptionnel et des panoramas ouverts sur les hauts sommets catalans.</p><a href="#contact">Découvrir <span>→</span></a></div>
+        </article>
+        <article class="station-card reveal">
+          <div class="card-image"><img src="https://images.unsplash.com/photo-1486911276844-633130c8dfe7?auto=format&fit=crop&w=1200&q=85" alt="Montagne enneigée aux Angles"><span class="altitude">1 650 m</span></div>
+          <div class="card-content"><p class="location">Pyrénées catalanes</p><h3>Les Angles</h3><p>Une station familiale, authentique et idéale pour apprendre en toute convivialité.</p><a href="#contact">Découvrir <span>→</span></a></div>
+        </article>
+        <article class="station-card reveal">
+          <div class="card-image"><img src="https://images.unsplash.com/photo-1529669853819-3f25d6cce8a4?auto=format&fit=crop&w=1200&q=85" alt="Station alpine de Val Thorens"><span class="altitude">2 300 m</span></div>
+          <div class="card-content"><p class="location">Les Trois Vallées</p><h3>Val Thorens</h3><p>La plus haute station d’Europe, réputée pour son domaine grandiose et ses neiges durables.</p><a href="#contact">Découvrir <span>→</span></a></div>
+        </article>
+        <article class="station-card reveal">
+          <div class="card-image"><img src="https://images.unsplash.com/photo-1483664852095-d6cc6870702d?auto=format&fit=crop&w=1200&q=85" alt="Vue des sommets de Chamonix"><span class="altitude">1 035 m</span></div>
+          <div class="card-content"><p class="location">Mont-Blanc</p><h3>Chamonix</h3><p>Le berceau du ski alpin où le spectacle des montagnes est aussi grand que l’émotion.</p><a href="#contact">Découvrir <span>→</span></a></div>
+        </article>
+        <article class="station-card reveal">
+          <div class="card-image"><img src="https://images.unsplash.com/photo-1517825738774-7de9363ef735?auto=format&fit=crop&w=1200&q=85" alt="Pistes et chalets de La Plagne"><span class="altitude">1 970 m</span></div>
+          <div class="card-content"><p class="location">Paradiski</p><h3>La Plagne</h3><p>Des pistes pour tous les niveaux reliées à un immense espace skiable entre glacier et forêt.</p><a href="#contact">Découvrir <span>→</span></a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="disciplines section" id="disciplines">
+      <div class="section-heading light reveal">
+        <p class="eyebrow"><span></span> Trouvez votre style</p>
+        <h2>Les disciplines</h2>
+      </div>
+      <div class="discipline-grid">
+        <article class="discipline-card reveal"><img src="https://images.unsplash.com/photo-1548777123-e216912df7d8?auto=format&fit=crop&w=900&q=85" alt="Skieur sur piste"><div><span>01</span><h3>Ski alpin</h3><p>Vitesse, technique et virages précis sur des pistes variées.</p></div></article>
+        <article class="discipline-card reveal"><img src="https://images.unsplash.com/photo-1499084732479-de2c02d45fc4?auto=format&fit=crop&w=900&q=85" alt="Snowboardeur sur neige"><div><span>02</span><h3>Snowboard</h3><p>Liberté de mouvement, courbes et sensations sur neige fraîche.</p></div></article>
+        <article class="discipline-card reveal"><img src="https://images.unsplash.com/photo-1502780402662-acc01917e3aa?auto=format&fit=crop&w=900&q=85" alt="Skieur freestyle"><div><span>03</span><h3>Ski freestyle</h3><p>Sautez, glissez et exprimez votre créativité sur les snowparks.</p></div></article>
+        <article class="discipline-card reveal"><img src="https://images.unsplash.com/photo-1553736277-2c98aaf2ac91?auto=format&fit=crop&w=900&q=85" alt="Ski de randonnée en montagne"><div><span>04</span><h3>Ski de randonnée</h3><p>Explorez les espaces sauvages loin des remontées mécaniques.</p></div></article>
+        <article class="discipline-card reveal"><img src="https://images.unsplash.com/photo-1519677100203-a0e668c92439?auto=format&fit=crop&w=900&q=85" alt="Pratiquants de biathlon en hiver"><div><span>05</span><h3>Biathlon</h3><p>Alliez endurance sur skis et précision au tir.</p></div></article>
+      </div>
+    </section>
+
+    <section class="advice section" id="conseils">
+      <div class="section-heading reveal">
+        <p class="eyebrow dark"><span></span> Préparez votre séjour</p>
+        <h2>Les conseils des pros</h2>
+      </div>
+      <div class="advice-layout">
+        <div class="advice-image reveal"><img src="https://images.unsplash.com/photo-1455156218388-5e61b526818b?auto=format&fit=crop&w=1000&q=85" alt="Skieur devant un panorama de montagnes"></div>
+        <div class="advice-list">
+          <details class="reveal" open><summary><span>01</span>Quel matériel choisir ?<i>+</i></summary><p>Privilégiez des skis adaptés à votre niveau et à votre pratique, des chaussures confortables, un casque, des lunettes et des bâtons réglables.</p></details>
+          <details class="reveal"><summary><span>02</span>Comment débuter le ski ?<i>+</i></summary><p>Commencez par une leçon avec un moniteur diplômé. Travaillez d’abord l’équilibre, les virages en chasse-neige et les premiers arrêts.</p></details>
+          <details class="reveal"><summary><span>03</span>Quelles règles de sécurité ?<i>+</i></summary><p>Respectez les balisages, adaptez votre vitesse, regardez en amont avant de repartir et ne quittez jamais une piste hors zone sécurisée.</p></details>
+          <details class="reveal"><summary><span>04</span>Comment bien s’habiller ?<i>+</i></summary><p>Adoptez le système trois couches : respirante au contact de la peau, isolante au milieu et imperméable contre le vent et la neige.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="weather section" id="meteo">
+      <div class="weather-overlay"></div>
+      <div class="weather-content reveal">
+        <p class="eyebrow"><span></span> Conditions en direct</p>
+        <h2>Météo & enneigement</h2>
+        <div class="weather-grid">
+          <div class="weather-card"><span class="weather-icon">❄</span><p>Température</p><strong>–5 °C</strong><small>Alt. 2 000 m</small></div>
+          <div class="weather-card"><span class="weather-icon">☁</span><p>Enneigement</p><strong>185 cm</strong><small>Base enneigée</small></div>
+          <div class="weather-card"><span class="weather-icon">↗</span><p>Vent</p><strong>12 km/h</strong><small>Nord-ouest</small></div>
+          <div class="weather-card"><span class="weather-icon">☀</span><p>Aujourd’hui</p><strong>Soleil</strong><small>Visibilité optimale</small></div>
+        </div>
+        <p class="weather-note">Aperçu indicatif — consultez les services officiels avant toute sortie.</p>
+      </div>
+    </section>
+
+    <section class="gallery section" id="galerie">
+      <div class="section-heading reveal">
+        <p class="eyebrow dark"><span></span> Instants de montagne</p>
+        <h2>Galerie inspiration</h2>
+      </div>
+      <div class="gallery-grid">
+        <button class="gallery-item reveal" type="button" data-full="https://images.unsplash.com/photo-1486911276844-633130c8dfe7?auto=format&fit=crop&w=1800&q=90"><img src="https://images.unsplash.com/photo-1486911276844-633130c8dfe7?auto=format&fit=crop&w=900&q=85" alt="Montagne enneigée au lever du soleil"></button>
+        <button class="gallery-item reveal" type="button" data-full="https://images.unsplash.com/photo-1551698618-1dfe5d97d1f43?auto=format&fit=crop&w=1800&q=90"><img src="https://images.unsplash.com/photo-1551698618-1dfe5d97d1f43?auto=format&fit=crop&w=900&q=85" alt="Piste de ski dans les Alpes"></button>
+        <button class="gallery-item reveal" type="button" data-full="https://images.unsplash.com/photo-1499084732479-de2c02d45fc4?auto=format&fit=crop&w=1800&q=90"><img src="https://images.unsplash.com/photo-1499084732479-de2c02d45fc4?auto=format&fit=crop&w=900&q=85" alt="Snowboardeur en action"></button>
+        <button class="gallery-item reveal" type="button" data-full="https://images.unsplash.com/photo-1483664852095-d6cc6870702d?auto=format&fit=crop&w=1800&q=90"><img src="https://images.unsplash.com/photo-1483664852095-d6cc6870702d?auto=format&fit=crop&w=900&q=85" alt="Chaîne de montagnes en hiver"></button>
+        <button class="gallery-item reveal" type="button" data-full="https://images.unsplash.com/photo-1548777123-e216912df7d8?auto=format&fit=crop&w=1800&q=90"><img src="https://images.unsplash.com/photo-1548777123-e216912df7d8?auto=format&fit=crop&w=900&q=85" alt="Skieur dans la poudreuse"></button>
+        <button class="gallery-item reveal" type="button" data-full="https://images.unsplash.com/photo-1517825738774-7de9363ef735?auto=format&fit=crop&w=1800&q=90"><img src="https://images.unsplash.com/photo-1517825738774-7de9363ef735?auto=format&fit=crop&w=900&q=85" alt="Vue panoramique des sommets"></button>
+        <button class="gallery-item reveal" type="button" data-full="https://images.unsplash.com/photo-1529669853819-3f25d6cce8a4?auto=format&fit=crop&w=1800&q=90"><img src="https://images.unsplash.com/photo-1529669853819-3f25d6cce8a4?auto=format&fit=crop&w=900&q=85" alt="Paysage hivernal spectaculaire"></button>
+        <button class="gallery-item reveal" type="button" data-full="https://images.unsplash.com/photo-1455156218388-5e61b526818b?auto=format&fit=crop&w=1800&q=90"><img src="https://images.unsplash.com/photo-1455156218388-5e61b526818b?auto=format&fit=crop&w=900&q=85" alt="Aventurier dans la neige"></button>
+        <button class="gallery-item reveal" type="button" data-full="https://images.unsplash.com/photo-1502780402662-acc01917e3aa?auto=format&fit=crop&w=1800&q=90"><img src="https://images.unsplash.com/photo-1502780402662-acc01917e3aa?auto=format&fit=crop&w=900&q=85" alt="Figure freestyle en ski"></button>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="contact-inner">
+        <div class="contact-copy reveal"><p class="eyebrow"><span></span> Partons ensemble</p><h2>Votre prochaine aventure commence ici.</h2><p>Une question sur une station, un séjour ou une discipline ? Écrivez-nous.</p></div>
+        <form class="contact-form reveal" id="contactForm">
+          <label>Nom<input type="text" name="name" placeholder="Votre nom" required></label>
+          <label>Email<input type="email" name="email" placeholder="votre@email.fr" required></label>
+          <label>Destination<select name="destination"><option>Choisir une station</option><option>Font-Romeu</option><option>Les Angles</option><option>Val Thorens</option><option>Chamonix</option><option>La Plagne</option></select></label>
+          <label class="full">Message<textarea name="message" rows="4" placeholder="Parlez-nous de votre projet..." required></textarea></label>
+          <button class="primary-button full" type="submit">Envoyer ma demande <span>→</span></button>
+          <p class="form-status full" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo footer-logo" href="#accueil"><span class="logo-mark">SA</span><span>Ski Aventure</span></a>
+    <p>© 2026 Ski Aventure. Tous droits réservés.</p>
+    <a href="#accueil" class="back-to-top" aria-label="Retour en haut">↑</a>
+  </footer>
+
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Image agrandie">
+    <button type="button" class="lightbox-close" aria-label="Fermer">×</button>
+    <img src="" alt="">
+  </div>
+</body>
+</html>
